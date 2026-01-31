@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     clickableItems.forEach(function (item) {
         item.addEventListener('click', function (event) {
-            alert("Button clicked! This service is not available right now. Thanks.");
+            alert("Button clicked This service is not available right now. Thanks.");
         });
     });
     const toggleBtn = document.querySelector('.toggle');

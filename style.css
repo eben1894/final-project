@@ -64,8 +64,8 @@ body {
   background-size: cover;
   background-position: center;
   color: white;
-  padding-bottom: 100px;
-  min-height: 100vh;
+  padding-bottom: 70px;
+  /* min-height: 100vh; */
   overflow: hidden;
   margin-top: 0;
 }
@@ -270,7 +270,7 @@ padding-bottom: 15px;
 }
 
 .section-apart {
-  padding: 60px 20px;
+  padding: 0px 20px;
   max-width: 1200px;
   margin: 0 auto;
 }
@@ -355,7 +355,7 @@ padding-bottom: 15px;
   font-weight: 700;
 }
 .shop-now:hover{
-    background-color: black;
+    background-color: rgb(61, 60, 60);
     color: white;
     font-weight: 600;
 }
@@ -378,7 +378,6 @@ padding-bottom: 15px;
     background: white;
     border-radius: 2px;
   }
-
   .nav-menu {
     display: none;
     position: absolute;
@@ -441,7 +440,8 @@ padding-bottom: 15px;
   .discover{
     font-size: 13px;
   }
-}
+  }
+  
 
 @media (min-width: 401px) and (max-width: 470px){
   .toggle {
